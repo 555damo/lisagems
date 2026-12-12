@@ -83,6 +83,8 @@ function renderProduct() {
     ["03", `${p.name}, close detail`, ""],
     ["04", `${p.name}, fastening detail`, ""],
     ["05", `${p.name}, worn`, "wide"],
+    ["05b", `${p.name}, worn`, ""],
+    ["05c", `${p.name}, worn`, ""],
   ];
   root.querySelector(".gallery").innerHTML = shots
     .map(([s, alt, cls]) => `<figure class="${cls}"><img src="img/${p.id}-${s}.jpg" alt="${alt}" ${s === "stone" ? "" : 'loading="lazy"'}></figure>`)
