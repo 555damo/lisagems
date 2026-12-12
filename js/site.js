@@ -74,7 +74,7 @@ function renderProduct() {
   if (!root) return;
   const id = new URLSearchParams(location.search).get("p");
   const p = byId(id) || PRODUCTS[0];
-  document.title = `${p.name} — Studio Name`;
+  document.title = `${p.name} — LisaGems`;
 
   const shots = [
     ["stone", `${p.name} on stone`, "wide"],
