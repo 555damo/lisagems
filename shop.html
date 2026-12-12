@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop — Studio Name</title>
+<meta name="description" content="All earrings and necklaces.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400&family=Figtree:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip caps" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="nav caps" aria-label="Main"><a href="shop.html" aria-current="page">Shop</a><a href="about.html">About</a></nav>
+  <a class="wordmark" href="index.html">Studio Name</a>
+  <a class="bag-link caps" href="#" aria-label="Bag">Bag (<span data-bag-count>0</span>)</a>
+</header>
+<main id="main">
+  <section class="band">
+    <div class="lead"><h1>All pieces</h1></div>
+    <div class="aside"><p data-count>4 pieces</p></div>
+  </section>
+  <div class="section-head">
+    <div class="filters caps" role="group" aria-label="Filter by type">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="earrings" aria-pressed="false">Earrings</button>
+      <button type="button" data-filter="necklaces" aria-pressed="false">Necklaces</button>
+    </div>
+  </div>
+  <div class="grid" data-grid></div>
+</main>
+<footer class="site-footer">
+  <div class="wordmark-foot">Studio Name</div>
+  <nav class="caps" aria-label="Footer">
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="mailto:hello@example.com">Contact</a>
+  </nav>
+  <small>Handmade in small numbers. © Studio Name</small>
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>
